@@ -1,9 +1,4 @@
 import os
-# import geopandas as gpd
-# import numpy as np
-# import rasterio
-# from rasterio.features import rasterize
-# from shapely.geometry import box
 import _engine.data_prep as conf
 from _engine.file_operations import extractTiffFIles, extractTiffAbsolutePaths
 
