@@ -26,4 +26,4 @@ parser = argparse.ArgumentParser("This script can be used to identify building o
 parser.add_argument("shape_file", help="This is the shape file tha will be used to annotate the image.")
 # parser.add_argument("aerial")
 args = parser.parse_args()
-print(args)
+print("Args:",args)
